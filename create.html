@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+</head>
+
+<body>
+    <main>
+        <div class="business-login-form">
+            <div class="form-container">
+                <a href="index.html" id="logo"><img src="img/logo.png" width="70px" alt=""></a>
+                <p class="title">Business Login</p>
+                <form class="form">
+                    <div class="input-group">
+                        <label for="username">Email</label>
+                        <input type="email" name="email" id="username" placeholder="you@company.com">
+                    </div>
+                    <div class="password-container input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="password">
+                        <i class="fa fa-eye" id="togglePassword"></i>
+                    </div>
+                    <button class="sign">Sign in</button>
+                </form>
+                <p class="signup">Don't have an account?
+                    <a rel="noopener noreferrer" href="#" class="">Sign up</a>
+                </p>
+            </div>
+        </div>
+    </main>
+    <script>
+        const togglePassword = document.querySelector('#togglePassword');
+        const password = document.querySelector('#password');
+
+        togglePassword.addEventListener('click', function (e) {
+            // toggle the type attribute
+            const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+            password.setAttribute('type', type);
+            // toggle the eye icon class if using a library like Font Awesome
+            this.classList.toggle('fa-eye-slash');
+        });
+    </script>
+</body>
+
+</html>

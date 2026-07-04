@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PartyPlug</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" id="logo"><img src="img/logo.png" width="70px" alt=""></a>
+            <div class="search-container">
+                <div class="location-wrapper">
+                    <span class="icon-location"></span>
+                    <span class="location-text">Abhayapuri</span>
+                    <span class="icon-dropdown"></span>
+                </div>
+                <input type="text" placeholder="Search events">
+                <button type="button" class="search-button">
+                    <span class="icon-search"></span>
+                </button>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html" class="active">Explore Events</a></li>
+                <li><a href="create.html">Create Events</a></li>
+                <li><a href="login.html" class="login">Login/Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="explore-events">
+            <h1>Explore Events</h1>
+            <div class="events-input">
+                <input type="search" class="events-search" placeholder="Search by event name..">
+                <input type="search" class="events-city" placeholder="Fliter by city...">
+                <div class="option">
+                    <button class="upcoming-btn active-option">Upcoming</button>
+                    <button class="past-btn">Past</button>
+                </div>
+            </div>
+            <div class="result">
+                <p>No events found matching your criteria.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="logoes">
+                <img src="img/logo.png" alt="">
+                <div class="co-logo">
+                    <img src="img/app_store_badge.png" alt="">
+                    <img src="img/google-play-badge.jpeg" alt="">
+                </div>
+            </div>
+            <div class="companyes">
+                <h3>Company</h3>
+                <p>About</p>
+                <p>Blog</p>
+                <p>Careers</p>
+                <p>Contact</p>
+                <p>FAQ</p>
+            </div>
+            <div class="organizer">
+                <h3>Qrganizer</h3>
+                <p>List your events</p>
+                <p>Scan App</p>
+                <p>Business Contact</p>
+            </div>
+            <div class="policies">
+                <h3>Policies</h3>
+                <p>Terms & Conditions</p>
+                <p>Privacy Policy</p>
+                <p>Cancellation Returns</p>
+                <p>Cookies</p>
+                <p>Sitemap</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>By accessing this page, you confirm that you have read, understood, and agreed to our Terms of Service,
+                Cookie Policy, Privacy Policy,
+                <br>and Content Guidelines. All rights reserved.
+            </p>
+        </div>
+    </footer>
+    <script>
+        const upcoming = document.querySelector('.upcoming-btn');
+        const past = document.querySelector('.past-btn');
+
+        upcoming.addEventListener("click", () => {
+            upcoming.classList.add("active-option");
+            past.style.background = "transparent";
+            past.classList.remove("active-option");
+            upcoming.style.background = "white";
+        });
+
+        past.addEventListener("click", () => {
+            past.classList.add("active-option");
+            upcoming.style.background = "transparent"
+            upcoming.classList.remove("active-option");
+            past.style.background = "white";
+        });
+    </script>
+</body>
+
+</html>

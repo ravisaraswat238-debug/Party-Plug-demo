@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PartyPlug</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" id="logo"><img src="img/logo.png" width="70px" alt=""></a>
+            <div class="search-container">
+                <div class="location-wrapper">
+                    <span class="icon-location"></span>
+                    <span class="location-text">Abhayapuri</span>
+                    <span class="icon-dropdown"></span>
+                </div>
+                <input type="text" placeholder="Search events">
+                <button type="button" class="search-button">
+                    <span class="icon-search"></span>
+                </button>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="explore.html">Explore Events</a></li>
+                <li><a href="create.html">Create Events</a></li>
+                <li><a href="login.html" class="login">Login/Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="login-form">
+            <div class="form-container">
+                <a href="main.html" id="logo"><img src="img/logo.png" width="70px" alt=""></a>
+                <div class="login-option">
+                    <button class="login-btn active-btn-option">Login</button>
+                    <button class="signup-btn">Sign Up</button>
+                </div>
+                <form class="log form">
+                    <div class="input-group">
+                        <label for="username">Email </label>
+                        <input type="email" name="email" id="username" placeholder="you@company.com">
+                    </div>
+                    <div class="password-container input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="password">
+                        <i class="fa fa-eye" id="togglePassword"></i>
+                    </div>
+                    <button class="login">Send Login OTP</button>
+                </form>
+
+
+                <form class="signup form">
+                    <div class="input-group">
+                        <label for="username">FULL NAME </label>
+                        <input type="text" name="username" id="username" placeholder="your name">
+                    </div>
+                        <div class="input-group">
+                            <label for="gender">GENDER </label>
+                            <input type="text" name="gender" id="gender" placeholder="Gender">
+                        </div>
+                        <div class="input-group">
+                            <label for="date">DATE OF BIRTH </label>
+                            <input type="date" name="date" id="date" placeholder="mm/dd/yy">
+                        </div>
+                    <div class="input-group">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" placeholder="your@gmial.com">
+                    </div>
+                    <button class="login">Create Account</button>
+                </form>
+                <p>
+                    By continuing, you agree to our <span>Terms</span> and <span>Privacy</span> <span>Policy</span>
+                </p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="logoes">
+                <img src="img/logo.png" alt="">
+                <div class="co-logo">
+                    <img src="img/app_store_badge.png" alt="">
+                    <img src="img/google-play-badge.jpeg" alt="">
+                </div>
+            </div>
+            <div class="companyes">
+                <h3>Company</h3>
+                <p>About</p>
+                <p>Blog</p>
+                <p>Careers</p>
+                <p>Contact</p>
+                <p>FAQ</p>
+            </div>
+            <div class="organizer">
+                <h3>Qrganizer</h3>
+                <p>List your events</p>
+                <p>Scan App</p>
+                <p>Business Contact</p>
+            </div>
+            <div class="policies">
+                <h3>Policies</h3>
+                <p>Terms & Conditions</p>
+                <p>Privacy Policy</p>
+                <p>Cancellation Returns</p>
+                <p>Cookies</p>
+                <p>Sitemap</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>By accessing this page, you confirm that you have read, understood, and agreed to our Terms of Service,
+                Cookie Policy, Privacy Policy,
+                <br>and Content Guidelines. All rights reserved.
+            </p>
+        </div>
+    </footer>
+    <script>
+        const login = document.querySelector('.login-btn');
+        const signup = document.querySelector('.signup-btn');
+        const logForm = document.querySelector('.log');
+        const signupForm = document.querySelector('.signup');
+
+        login.addEventListener("click", () => {
+            login.classList.add("active-btn-option");
+            signup.style.background = "transparent";
+            signup.classList.remove("active-btn-option");
+            login.style.background = "white";
+            signupForm.style.display = "none";
+            logForm.style.display = "block";
+        });
+
+        signup.addEventListener("click", () => {
+            signup.classList.add("active-btn-option");
+            login.style.background = "transparent"
+            login.classList.remove("active-btn-option");
+            signup.style.background = "white";
+            logForm.style.display = "none";
+            signupForm.style.display = "block";
+        });
+
+    </script>
+</body>
+
+</html>
